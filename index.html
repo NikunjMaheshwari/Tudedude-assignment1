@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuteDude Learning Platform</title>
+
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+
+</head>
+
+<body id="top">
+
+<!-- HEADER -->
+
+<header>
+    <h1>Welcome to <mark>TuteDude</mark></h1>
+
+
+<p>
+    <em>A project designed by <strong>TuteDude</strong> to learn HTML</em>
+</p>
+
+<p>Best Tutedude in town since 2021</p>
+
+<nav>
+    <ul>
+        <li><a href="#about">About TD</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#trivia">Taco Trivia</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#feedback">Feedback Form</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<figure>
+    <img src="Untitled.jpeg" alt="Learning Image" width="400">
+    <figcaption>Tutedude and a drink</figcaption>
+</figure>
+
+
+</header>
+
+<hr>
+
+<!-- MAIN CONTENT -->
+
+<main>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2>About TD</h2>
+
+
+<article>
+    <p>
+        <abbr title="TuteDude">TD</abbr> was founded in 
+        <time datetime="2021">2021</time>. 
+        This demo project was crafted by <strong>TuteDude</strong> for learning all major HTML tags.
+    </p>
+
+    <blockquote>
+        "Level up your career with expert mentorship & internships for FREE"
+        <cite>– TuteDude</cite>
+    </blockquote>
+</article>
+
+</section>
+
+<hr>
+
+<!-- MENU -->
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <h4 style="margin-left: 200px;">TuteDude Complete Taco Menu</h4>
+
+
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Type</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Speed</th>
+            <th>Total Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td rowspan="3"><strong>TuteDude</strong></td>
+            <td>Crunchy (Beef)</td>
+            <td>1</td>
+            <td>$1.50</td>
+            <td>3</td>
+            <td>$3.25</td>
+        </tr>
+
+        <tr>
+            <td>Crunchy (Chicken)</td>
+            <td>1</td>
+            <td>$1.75</td>
+            <td>3</td>
+            <td>$3.50</td>
+        </tr>
+
+        <tr>
+            <td>
+                Crunchy (Veggie)
+                <br><br>
+
+                <table border="1" cellpadding="6" cellspacing="0">
+                    <caption><strong><i>Nutrition Info</i></strong></caption>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Value</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>150 kcal</td>
+                    </tr>
+                    <tr>
+                        <td>Protein</td>
+                        <td>5 g</td>
+                    </tr>
+                    <tr>
+                        <td>Fiber</td>
+                        <td>4 g</td>
+                    </tr>
+                </table>
+            </td>
+            <td>1</td>
+            <td>$1.25</td>
+            <td>3</td>
+            <td>$3.00</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2"><strong>Soft TuteDude</strong></td>
+            <td>Soft (Beef)</td>
+            <td>2</td>
+            <td>$3.50</td>
+            <td>4</td>
+            <td>$6.50</td>
+        </tr>
+
+        <tr>
+            <td>Soft (Veggie)</td>
+            <td>2</td>
+            <td>$3.00</td>
+            <td>4</td>
+            <td>$5.50</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2"><strong>Combos</strong></td>
+            <td>2 Crunchy + Drink</td>
+            <td colspan="2">$4.50</td>
+            <td colspan="2" rowspan="2">N/A</td>
+        </tr>
+
+        <tr>
+            <td>
+                2 Soft + Drink
+                <br><br>
+
+                <table border="1" cellpadding="6" cellspacing="0">
+                    <caption><i>Combo Meals Nutrition Facts</i></caption>
+                    <tr>
+                        <th>Item</th>
+                        <th>Calories</th>
+                        <th>Sugar</th>
+                    </tr>
+                    <tr>
+                        <td>Soft Taco</td>
+                        <td>200 kcal</td>
+                        <td>2 g</td>
+                    </tr>
+                    <tr>
+                        <td>Drink</td>
+                        <td>120 kcal</td>
+                        <td>25 g</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td><strong>320 kcal</strong></td>
+                        <td><strong>27 g</strong></td>
+                    </tr>
+                </table>
+            </td>
+            <td colspan="2">$5.00</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2"><strong>Extras</strong></td>
+            <td>Chips & Salsa</td>
+            <td colspan="4">$2.00</td>
+        </tr>
+
+        <tr>
+            <td>Guacamole</td>
+            <td colspan="4">$1.50</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="6">
+                <strong>Average Meal Price Range: $2.00 – $6.50</strong>
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+<a href="#top">⬆ Back to Top</a>
+
+
+</section>
+
+<hr>
+
+<!-- TRIVIA -->
+
+<section id="trivia">
+    <h2>Taco Trivia</h2>
+
+
+<aside>
+    <details>
+        <summary>When did TuteDude first appear in the United States?</summary>
+        <p>Tacos originated in Mexico and are now popular worldwide!</p>
+    </details>
+</aside>
+
+
+</section>
+
+<hr>
+
+<!-- EXTRAS -->
+
+<section id="extras">
+    <h2>Media Fun</h2>
+
+
+<h3>Listen to Taco Music</h3>
+<audio controls>
+    <source src="sample.mp3" type="audio/mpeg">
+</audio>
+
+<h3>Watch Taco Videos</h3>
+<video width="300" controls>
+    <source src="sample.mp4" type="video/mp4">
+</video>
+
+
+</section>
+
+<hr>
+
+<!-- FEEDBACK -->
+
+<section id="feedback">
+    <h2>Give Us Your Feedback</h2>
+
+
+<form>
+    <fieldset>
+        <legend>Your Info</legend>
+
+        Name:
+        <input type="text" required><br><br>
+
+        Email:
+        <input type="email" required><br><br>
+
+        Favorite Taco:
+        <select>
+            <option>Crunchy (Beef)</option>
+            <option>Crunchy (Chicken)</option>
+            <option>Crunchy (Veggie)</option>
+            <option>Soft (Beef)</option>
+            <option>Soft (Veggie)</option>
+        </select><br><br>
+
+        Your Message: <br>
+        <textarea rows="4"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </fieldset>
+</form>
+
+
+</section>
+
+</main>
+
+<hr>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+    <h2>Contact Us</h2>
+
+<address>
+    TuteDude <br>
+    123 Taco Street <br>
+    Taco Town, TX 75000 <br>
+    Email: <a href="mailto:info@tudedude.com">info@tudedude.com</a>
+</address>
+
+<p>
+    &copy; <time datetime="2025">2025</time> TuteDude. All rights reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
